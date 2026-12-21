@@ -17,7 +17,7 @@
 
 <div align="center">
   <img
-    src="https://github-readme-stats-six-seven.vercel.app/api?username=ShrekBytes&hide_title=true&hide_rank=true&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=react&locale=en&hide_border=true"
+    src="https://github-stats-extended.vercel.app/api?username=ShrekBytes&hide_title=true&hide_rank=true&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=react&locale=en&hide_border=true"
     height="167"
     alt="stats graph"
   />
